@@ -1,0 +1,42 @@
+{
+  "business": "Acosta Construction Inc, Hayward",
+  "checked": "2026-12-22",
+  "preview": "Independent design preview, not official business website. Owner approval required.",
+  "identity_match": "Phone (650) 678-9665 matches Facebook, Google Maps and Yelp. Instagram linked by Facebook.",
+  "profiles": {
+    "facebook": "https://www.facebook.com/acostaconstrucioninc/",
+    "instagram": "https://www.instagram.com/acostaconstructioninc/",
+    "yelp": "https://www.yelp.com/biz/acosta-construction-hayward-4",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=Acosta+Construction+Inc+22381+Princeton+St+Hayward&query_place_id=ChIJgSYz1W-Rj4ARyAUdl0jzvlU",
+    "whatsapp": "https://wa.me/16506789665"
+  },
+  "location": "22381 Princeton St, Hayward, CA 94541, as displayed on Google Maps. Not an assertion of walk-in office availability.",
+  "ratings": {
+    "Google": {
+      "rating": 4.8,
+      "count": 4
+    },
+    "Yelp": {
+      "rating": 5.0,
+      "count": 1
+    }
+  },
+  "reviews": [
+    {
+      "source": "Google Maps",
+      "author": "Vlogs4LIFE 210",
+      "excerpt": "Stress free and very reliable.",
+      "date_displayed": "11 months ago on December 22, 2026"
+    },
+    {
+      "source": "Yelp",
+      "author": "Tom S.",
+      "excerpt": "on time, quality work.",
+      "date": "2015-08-28"
+    }
+  ],
+  "service_copy": "Proposed copy grounded in Yelp owner description and business-uploaded project photos; final scope awaits owner approval.",
+  "brand": "Black-and-white logo from Facebook. No official brand guide supplied.",
+  "photos": "Three business-uploaded Google Maps photos credited in ../photo-sources.json. Logo from business Facebook profile.",
+  "translations": "Spanish review excerpts are translations."
+}
